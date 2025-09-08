@@ -1,0 +1,6 @@
+@KPZ_LAB4_HostAddress = http://localhost:5026
+
+GET {{KPZ_LAB4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

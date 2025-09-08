@@ -1,0 +1,137 @@
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 50px;
+    text-align: center;
+    background-color: #f9f9f9;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+  
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+  
+.input {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+  
+.input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+  
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+  
+.button {
+    flex: 1;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s, transform 0.2s ease-in-out;
+}
+  
+.button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+  
+.delete-button {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #ff4136;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s ease-in-out;
+}
+  
+.delete-button:hover {
+    background-color: #d63031;
+    transform: scale(1.05);
+}
+  
+.message {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #2e7d32;
+}
+  
+.error-message {
+    color: #d32f2f;
+}
+
+.password-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+.show-password-btn {
+    background-color: transparent;
+    border: none;
+    color: #007bff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+  
+.show-password-btn:hover {
+    color: #0056b3;
+}
+
+.logout-button {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: rgb(92, 92, 255);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s ease-in-out;
+  }
+  
+.logout-button:hover {
+    background-color: blue;
+    transform: scale(1.05);
+}
+  
+.open-button {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #34b051;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s ease-in-out;
+}
+  
+.open-button:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
